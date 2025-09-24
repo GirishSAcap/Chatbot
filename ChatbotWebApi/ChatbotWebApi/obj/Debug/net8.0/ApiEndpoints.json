@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "ChatbotWebApi.Controller.ChatController",
+    "Method": "Get",
+    "RelativePath": "api/Chat",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ChatbotWebApi.Controller.ChatController",
+    "Method": "Post",
+    "RelativePath": "api/Chat/Chat",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "message",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

@@ -1,0 +1,6 @@
+@ChatbotWebApi_HostAddress = http://localhost:5137
+
+GET {{ChatbotServices_HostAddress}}/Chat/
+Accept: application/json
+
+###

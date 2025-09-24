@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\Projects\\ACAP_Projects\\CGBytes\\ChatbotWebApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25E0A7-7B8B-4BF4-9F26-2755AFE6BBA0}|ChatbotWebApi\\ChatbotWebApi.csproj|h:\\projects\\acap_projects\\cgbytes\\chatbotwebapi\\chatbotwebapi\\controller\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25E0A7-7B8B-4BF4-9F26-2755AFE6BBA0}|ChatbotWebApi\\ChatbotWebApi.csproj|solutionrelative:chatbotwebapi\\controller\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25E0A7-7B8B-4BF4-9F26-2755AFE6BBA0}|ChatbotWebApi\\ChatbotWebApi.csproj|h:\\projects\\acap_projects\\cgbytes\\chatbotwebapi\\chatbotwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25E0A7-7B8B-4BF4-9F26-2755AFE6BBA0}|ChatbotWebApi\\ChatbotWebApi.csproj|solutionrelative:chatbotwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25E0A7-7B8B-4BF4-9F26-2755AFE6BBA0}|ChatbotWebApi\\ChatbotWebApi.csproj|h:\\projects\\acap_projects\\cgbytes\\chatbotwebapi\\chatbotwebapi\\services\\personaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25E0A7-7B8B-4BF4-9F26-2755AFE6BBA0}|ChatbotWebApi\\ChatbotWebApi.csproj|solutionrelative:chatbotwebapi\\services\\personaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25E0A7-7B8B-4BF4-9F26-2755AFE6BBA0}|ChatbotWebApi\\ChatbotWebApi.csproj|h:\\projects\\acap_projects\\cgbytes\\chatbotwebapi\\chatbotwebapi\\services\\promptbuildertokenaware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25E0A7-7B8B-4BF4-9F26-2755AFE6BBA0}|ChatbotWebApi\\ChatbotWebApi.csproj|solutionrelative:chatbotwebapi\\services\\promptbuildertokenaware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25E0A7-7B8B-4BF4-9F26-2755AFE6BBA0}|ChatbotWebApi\\ChatbotWebApi.csproj|h:\\projects\\acap_projects\\cgbytes\\chatbotwebapi\\chatbotwebapi\\services\\transcriptstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25E0A7-7B8B-4BF4-9F26-2755AFE6BBA0}|ChatbotWebApi\\ChatbotWebApi.csproj|solutionrelative:chatbotwebapi\\services\\transcriptstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25E0A7-7B8B-4BF4-9F26-2755AFE6BBA0}|ChatbotWebApi\\ChatbotWebApi.csproj|h:\\projects\\acap_projects\\cgbytes\\chatbotwebapi\\chatbotwebapi\\model\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25E0A7-7B8B-4BF4-9F26-2755AFE6BBA0}|ChatbotWebApi\\ChatbotWebApi.csproj|solutionrelative:chatbotwebapi\\model\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25E0A7-7B8B-4BF4-9F26-2755AFE6BBA0}|ChatbotWebApi\\ChatbotWebApi.csproj|h:\\projects\\acap_projects\\cgbytes\\chatbotwebapi\\chatbotwebapi\\services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25E0A7-7B8B-4BF4-9F26-2755AFE6BBA0}|ChatbotWebApi\\ChatbotWebApi.csproj|solutionrelative:chatbotwebapi\\services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25E0A7-7B8B-4BF4-9F26-2755AFE6BBA0}|ChatbotWebApi\\ChatbotWebApi.csproj|h:\\projects\\acap_projects\\cgbytes\\chatbotwebapi\\chatbotwebapi\\services\\ichatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25E0A7-7B8B-4BF4-9F26-2755AFE6BBA0}|ChatbotWebApi\\ChatbotWebApi.csproj|solutionrelative:chatbotwebapi\\services\\ichatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25E0A7-7B8B-4BF4-9F26-2755AFE6BBA0}|ChatbotWebApi\\ChatbotWebApi.csproj|h:\\projects\\acap_projects\\cgbytes\\chatbotwebapi\\chatbotwebapi\\services\\ipersonaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25E0A7-7B8B-4BF4-9F26-2755AFE6BBA0}|ChatbotWebApi\\ChatbotWebApi.csproj|solutionrelative:chatbotwebapi\\services\\ipersonaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25E0A7-7B8B-4BF4-9F26-2755AFE6BBA0}|ChatbotWebApi\\ChatbotWebApi.csproj|h:\\projects\\acap_projects\\cgbytes\\chatbotwebapi\\chatbotwebapi\\datamanager\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25E0A7-7B8B-4BF4-9F26-2755AFE6BBA0}|ChatbotWebApi\\ChatbotWebApi.csproj|solutionrelative:chatbotwebapi\\datamanager\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Persona.cs",
+              "DocumentMoniker": "H:\\Projects\\ACAP_Projects\\CGBytes\\ChatbotWebApi\\ChatbotWebApi\\Model\\Persona.cs",
+              "RelativeDocumentMoniker": "ChatbotWebApi\\Model\\Persona.cs",
+              "ToolTip": "H:\\Projects\\ACAP_Projects\\CGBytes\\ChatbotWebApi\\ChatbotWebApi\\Model\\Persona.cs",
+              "RelativeToolTip": "ChatbotWebApi\\Model\\Persona.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T06:14:20.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TranscriptStore.cs",
+              "DocumentMoniker": "H:\\Projects\\ACAP_Projects\\CGBytes\\ChatbotWebApi\\ChatbotWebApi\\Services\\TranscriptStore.cs",
+              "RelativeDocumentMoniker": "ChatbotWebApi\\Services\\TranscriptStore.cs",
+              "ToolTip": "H:\\Projects\\ACAP_Projects\\CGBytes\\ChatbotWebApi\\ChatbotWebApi\\Services\\TranscriptStore.cs",
+              "RelativeToolTip": "ChatbotWebApi\\Services\\TranscriptStore.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwCEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T06:12:30.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PromptBuilderTokenAware.cs",
+              "DocumentMoniker": "H:\\Projects\\ACAP_Projects\\CGBytes\\ChatbotWebApi\\ChatbotWebApi\\Services\\PromptBuilderTokenAware.cs",
+              "RelativeDocumentMoniker": "ChatbotWebApi\\Services\\PromptBuilderTokenAware.cs",
+              "ToolTip": "H:\\Projects\\ACAP_Projects\\CGBytes\\ChatbotWebApi\\ChatbotWebApi\\Services\\PromptBuilderTokenAware.cs",
+              "RelativeToolTip": "ChatbotWebApi\\Services\\PromptBuilderTokenAware.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T06:07:13.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "H:\\Projects\\ACAP_Projects\\CGBytes\\ChatbotWebApi\\ChatbotWebApi\\Program.cs",
+              "RelativeDocumentMoniker": "ChatbotWebApi\\Program.cs",
+              "ToolTip": "H:\\Projects\\ACAP_Projects\\CGBytes\\ChatbotWebApi\\ChatbotWebApi\\Program.cs",
+              "RelativeToolTip": "ChatbotWebApi\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T11:04:03.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChatController.cs",
+              "DocumentMoniker": "H:\\Projects\\ACAP_Projects\\CGBytes\\ChatbotWebApi\\ChatbotWebApi\\Controller\\ChatController.cs",
+              "RelativeDocumentMoniker": "ChatbotWebApi\\Controller\\ChatController.cs",
+              "ToolTip": "H:\\Projects\\ACAP_Projects\\CGBytes\\ChatbotWebApi\\ChatbotWebApi\\Controller\\ChatController.cs",
+              "RelativeToolTip": "ChatbotWebApi\\Controller\\ChatController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAkwBkAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T11:01:22.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IPersonaService.cs",
+              "DocumentMoniker": "H:\\Projects\\ACAP_Projects\\CGBytes\\ChatbotWebApi\\ChatbotWebApi\\Services\\IPersonaService.cs",
+              "RelativeDocumentMoniker": "ChatbotWebApi\\Services\\IPersonaService.cs",
+              "ToolTip": "H:\\Projects\\ACAP_Projects\\CGBytes\\ChatbotWebApi\\ChatbotWebApi\\Services\\IPersonaService.cs",
+              "RelativeToolTip": "ChatbotWebApi\\Services\\IPersonaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T10:32:02.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PersonaService.cs",
+              "DocumentMoniker": "H:\\Projects\\ACAP_Projects\\CGBytes\\ChatbotWebApi\\ChatbotWebApi\\Services\\PersonaService.cs",
+              "RelativeDocumentMoniker": "ChatbotWebApi\\Services\\PersonaService.cs",
+              "ToolTip": "H:\\Projects\\ACAP_Projects\\CGBytes\\ChatbotWebApi\\ChatbotWebApi\\Services\\PersonaService.cs",
+              "RelativeToolTip": "ChatbotWebApi\\Services\\PersonaService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAjwCQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T10:31:49.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IChatService.cs",
+              "DocumentMoniker": "H:\\Projects\\ACAP_Projects\\CGBytes\\ChatbotWebApi\\ChatbotWebApi\\Services\\IChatService.cs",
+              "RelativeDocumentMoniker": "ChatbotWebApi\\Services\\IChatService.cs",
+              "ToolTip": "H:\\Projects\\ACAP_Projects\\CGBytes\\ChatbotWebApi\\ChatbotWebApi\\Services\\IChatService.cs",
+              "RelativeToolTip": "ChatbotWebApi\\Services\\IChatService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T10:31:31.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ChatService.cs",
+              "DocumentMoniker": "H:\\Projects\\ACAP_Projects\\CGBytes\\ChatbotWebApi\\ChatbotWebApi\\Services\\ChatService.cs",
+              "RelativeDocumentMoniker": "ChatbotWebApi\\Services\\ChatService.cs",
+              "ToolTip": "H:\\Projects\\ACAP_Projects\\CGBytes\\ChatbotWebApi\\ChatbotWebApi\\Services\\ChatService.cs",
+              "RelativeToolTip": "ChatbotWebApi\\Services\\ChatService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T10:29:57.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "H:\\Projects\\ACAP_Projects\\CGBytes\\ChatbotWebApi\\ChatbotWebApi\\DataManager\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ChatbotWebApi\\DataManager\\AppDbContext.cs",
+              "ToolTip": "H:\\Projects\\ACAP_Projects\\CGBytes\\ChatbotWebApi\\ChatbotWebApi\\DataManager\\AppDbContext.cs",
+              "RelativeToolTip": "ChatbotWebApi\\DataManager\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T09:57:52.221Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
